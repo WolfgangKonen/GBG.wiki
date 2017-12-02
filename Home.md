@@ -12,7 +12,9 @@ write adaptations of this game for all agent algorithms. The motivation for GBG 
 1-player, 2-player and n-player board games. It provides a set of agents (**AI**’s) which can be applied to any such game. 
 New games can be coded following certain interfaces and then all agents of the GBG framework are available for that game. 
 New AI agents can be coded following certain other interfaces. Then, the new agent can be tested on all 
-games implemented in the GBG framework. It can be compared with all other AI agents in the GBG framework. 
+games implemented in the GBG framework. It can be compared with all other AI agents in the GBG framework.
+
+This wiki provides a quick overview over GBG. 
 
 For an in-depth description of classes and interfaces in GBG see the [technical report on GBG [Konen2017]](resources/TR-GBG.pdf). This technical report describes in tutorial form 
 the set of interfaces, abstract and non-abstract classes which help to standardize and implement
