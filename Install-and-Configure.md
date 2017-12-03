@@ -1,10 +1,13 @@
 ## Starting the framework
 
-(e.g. in Eclipse)  Make a new Eclipse project with build path GBG (this directory, containing src/ and lib/)
+Download GBG from this GitHub repository.
+
+If Eclipse is your preferred IDE: <br>
+Make a new Eclipse project with build path GBG (this directory, containing src/ and lib/)
 
 1. Project Properties - Java Build Path - Libraries - Add Library... - JCommon & JFreeChart
 2. Project Properties - Java Build Path - Libraries - Add JARs... - SourceGBG/lib/commons-compress-1.9
-3. Start the GUI: Right mouse on LaunchTrainTTT.java - Run - Run As... - Java Application
+3. Start the GUI: Right mouse on LaunchTrainTTT.java (package games.TicTacToe) - Run - Run As... - Java Application. (Similarly for all the other launchers found in the games package.)
 4. Optional, to locate help files: Edit .classpath and add line
 ```
 	<classpathentry excluding="**/*.java" kind="src" path="resources"/>
@@ -33,7 +36,7 @@ This is needed for Add JARs... above and for the imports in `agentIO/LoadSaveTD.
 and similar.
 
 JFreeChart is under Eclipse normally available as User Library (see Add Library... above). 
-If not, follow the tipps in [jfreechart-1.0.17-install.pdf](lib/jfreechart-1.0.19/jfreechart-1.0.17-install.pdf), p. 31-35.
+If not, follow the tipps in [jfreechart-1.0.17-install.pdf](../lib/jfreechart-1.0.19/jfreechart-1.0.17-install.pdf), p. 31-35.
 
 If this PDF is not available locally, download it from [https://sourceforge.net/projects/jfreechart/files/2.%20Documentation/1.0.17/jfreechart-1.0.17-install.pdf](https://sourceforge.net/projects/jfreechart/files/2.%20Documentation/1.0.17/jfreechart-1.0.17-install.pdf)
 
