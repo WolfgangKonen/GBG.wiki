@@ -1,18 +1,18 @@
 ## Class Organization
 
-After checking out the project, you'll have 4 folders:
+After checking out the project, you'll have 6 folders:
 
 * _src_: the Java source code
 * _lib_: the Java libraries needed to run the game
 * _doc_: the Javadoc
 * _agents_: within dirs [gameName] (and possible sub-dirs, if the game comes in different flavors, e.g. Hex) there are the stored agents. In sub-dirs _csv_ there are result files from playing games (play*.csv) or from multi training (multiTrain*.csv).
-* _logs_: within dirs [gameName] (and possible sub-dirs, if the game comes in different flavors, e.g. Hex) there are the stored game logs
+* _logs_: within dirs [gameName] (and possible sub-dirs, if the game comes in different flavors, e.g. Hex) there are the stored game logs.
 * _resources_: help files (HTM) and technical reports (PDF). In sub-dir R_plotTools some R-scripts for visualizing the results from the files in _agents/[gameName]/csv_.
 
 The source code is organized in 5 packages:
-* _games_: all generic game classes and interfaces. In sub-dirs [gameName] there are the game-specific files and the game GUI
+* _games_: all generic game classes and interfaces. In sub-dirs [gameName] there are the game-specific files and the game GUIs.
 * _controllers_: the generic AI interface (PlayAgent, AgentBase) and all the built-in AI agents
-* _params_: classes Par* with parameter settings and their GUI in classes *Params 
+* _params_: classes Par* with parameter settings, classes *Params with the corresponding GUIs 
 * _tools_: some auxiliary classes
 * _agentIO_: classes for loading and saving agents
 
