@@ -1,4 +1,4 @@
-##Class Organization
+## Class Organization
 
 After checking out the project, you'll have 4 folders:
 
