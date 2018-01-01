@@ -17,6 +17,8 @@ games implemented in the GBG framework. It can be compared with all other AI age
 
 ![Arena](https://github.com/WolfgangKonen/GBG/blob/master/resources/figArenaTrain.png)
 
+![Test](../resources/figArenaTrain.png)
+
 This wiki provides a quick overview over GBG. 
 
 For an in-depth description of classes and interfaces in GBG see the [technical report on GBG [Konen2017]](https://github.com/WolfgangKonen/GBG/blob/master/resources/TR-GBG.pdf). This technical report describes in tutorial form 
