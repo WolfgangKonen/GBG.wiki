@@ -15,11 +15,11 @@ New AI agents can be coded following certain other interfaces. Then, the new age
 games implemented in the GBG framework. It can be compared with all other AI agents in the GBG framework.
 
 
-![Arena](https://github.com/WolfgangKonen/GBG/wiki/resources/figArenaTrain.png)
+![Arena](https://github.com/WolfgangKonen/GBG/blob/master/resources/figArenaTrain.png)
 
 This wiki provides a quick overview over GBG. 
 
-For an in-depth description of classes and interfaces in GBG see the [technical report on GBG [Konen2017]](https://github.com/WolfgangKonen/GBG/resources/TR-GBG.pdf). This technical report describes in tutorial form 
+For an in-depth description of classes and interfaces in GBG see the [technical report on GBG [Konen2017]](https://github.com/WolfgangKonen/GBG/blob/master/resources/TR-GBG.pdf). This technical report describes in tutorial form 
 the set of interfaces, abstract and non-abstract classes which help to standardize and implement
 those parts of board game playing and learning that otherwise would be tedious and repetitive parts in coding. 
 Alternatively, you can reach the technical report after starting the GBG framework via  `Help - Show TR-GBG.pdf`.
