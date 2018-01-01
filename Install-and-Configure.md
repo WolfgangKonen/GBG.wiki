@@ -15,8 +15,8 @@ Make a new Eclipse project with build path GBG (this directory, containing src/ 
 5. Optional: Edit Run Configuration: Arguments - VM args = "-ea" (enable assertions, if you want them)
 
 
-## Tipps and tricks
-The following tipps and tricks are for IDE Eclipse.
+## Tips and tricks
+The following tips and tricks are for IDE Eclipse.
 
 If the help files in GBG/resources change: Right mouse on project root, F5, Build project. Then the help files will be automatically copied from GBG/resources to GBG/bin, and there the program will find them.
 
