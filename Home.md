@@ -13,7 +13,9 @@ write adaptations of this game for all agent algorithms. The motivation for GBG 
 New games can be coded following certain interfaces and then all agents of the GBG framework are available for that game. 
 New AI agents can be coded following certain other interfaces. Then, the new agent can be tested on all 
 games implemented in the GBG framework. It can be compared with all other AI agents in the GBG framework.
-![Arena](resources/figArenaTrain.png)
+
+
+![Arena](https://github.com/WolfgangKonen/GBG/resources/figArenaTrain.png)
 
 This wiki provides a quick overview over GBG. 
 
