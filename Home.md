@@ -15,9 +15,7 @@ New AI agents can be coded following certain other interfaces. Then, the new age
 games implemented in the GBG framework. It can be compared with all other AI agents in the GBG framework.
 
 
-![Arena](https://github.com/WolfgangKonen/GBG/blob/master/resources/figArenaTrain.png)
-
-![Test](../resources/figArenaTrain.png)
+![ArenaTrain](https://github.com/WolfgangKonen/GBG/blob/master/resources/figArenaTrain.png)
 
 This wiki provides a quick overview over GBG. 
 
