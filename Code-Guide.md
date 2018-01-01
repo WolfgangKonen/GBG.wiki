@@ -5,8 +5,8 @@ After checking out the project, you'll have 6 folders:
 * _src_: the Java source code
 * _lib_: the Java libraries needed to run the game
 * _doc_: the Javadoc
-* _agents_: within dirs [gameName] (and possible sub-dirs, if the game comes in different flavors, e.g. Hex) there are the stored agents. In sub-dirs _csv_ there are result files from playing games (play*.csv) or from multi training (multiTrain*.csv).
-* _logs_: within dirs [gameName] (and possible sub-dirs, if the game comes in different flavors, e.g. Hex) there are the stored game logs.
+* _agents_: in directories [gameName] (and possible sub-dirs, if the game comes in different flavors, e.g. Hex) there are the stored agents. In sub-dirs _csv_ there are result files from playing games (play*.csv) or from multi training (multiTrain*.csv).
+* _logs_: in directories [gameName] (and possible sub-dirs, if the game comes in different flavors, e.g. Hex) there are the stored game logs. [The _logs_ directory is not part of the GitHub distribution. It will be created as soon as the first game log is created.]
 * _resources_: help files (HTM) and technical reports (PDF). In sub-dir R_plotTools some R-scripts for visualizing the results from the files in _agents/[gameName]/csv_.
 
 The source code is organized in 5 packages:
