@@ -2,6 +2,8 @@
 
 Download GBG from this GitHub repository.
 
+Have Java 1.8 or higher installed.
+
 If Eclipse is your preferred IDE: <br>
 Make a new Eclipse project with build path GBG (this directory, containing src/ and lib/)
 
