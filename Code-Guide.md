@@ -18,3 +18,4 @@ The source code in _src_ is organized in 5 packages:
 * _tools_: some auxiliary classes
 * _agentIO_: classes for loading and saving agents
 
+For an in-depth description of classes and interfaces in GBG see the [technical report on GBG [Konen2017]](https://github.com/WolfgangKonen/GBG/blob/master/resources/TR-GBG.pdf). 
