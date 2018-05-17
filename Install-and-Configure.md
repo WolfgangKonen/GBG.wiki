@@ -5,11 +5,10 @@ Download GBG from this GitHub repository.
 Have Java 1.8 or higher installed.
 
 If Eclipse is your preferred IDE: <br>
-Make a new Eclipse project with build path GBG (this directory, containing src/ and lib/)
+Make a new Eclipse project (New - Java Project) with build path GBG (the downloaded directory, containing src/ and lib/)
 
-1. Project Properties - Java Build Path - Libraries - Add Library... - JCommon & JFreeChart
-2. Project Properties - Java Build Path - Libraries - Add JARs... - SourceGBG/lib/commons-compress-1.9
-3. Start the GUI: Right mouse on LaunchTrainTTT.java (package games.TicTacToe) - Run - Run As... - Java Application. (Similarly for all the other launchers found in the games package.)
+1. Project Properties - Java Compiler - Compiler Compliance Level: 1.8. And have the other two compliance levels in this window also set to 1.8
+2. Start the GUI: Right mouse on LaunchTrainTTT.java (package games.TicTacToe) - Run - Run As... - Java Application. (Similarly for all the other launchers found in the games package.)
 4. Optional, to locate help files: Edit .classpath and add line
 ```
 	<classpathentry excluding="**/*.java" kind="src" path="resources"/>
@@ -29,6 +28,10 @@ How to cure: Set this option in "Run Dialog - Arguments - VM-Arguments"
 ```
 then the program gets 2048 MB heap space and the error is gone.
 
+If the libraries are not in place (normally they should be found automatically in lib), locate them 'by hand' via 
+1. Project Properties - Java Build Path - Libraries - Add Library... - JCommon & JFreeChart
+2. Project Properties - Java Build Path - Libraries - Add JARs... - SourceGBG/lib/commons-compress-1.9
+
 If the JAR file commons-compress-1.9.jar is not on your system, locate it from [lib/commons-compress-1.9](lib/commons-compress-1.9) or download it from 
 	 [https://commons.apache.org/proper/commons-compress/download_compress.cgi](https://commons.apache.org/proper/commons-compress/download_compress.cgi).
 This is needed for Add JARs... above and for the imports in `agentIO/LoadSaveTD.java`:
@@ -37,8 +40,8 @@ This is needed for Add JARs... above and for the imports in `agentIO/LoadSaveTD.
 ```
 and similar.
 
-JFreeChart is under Eclipse normally available as User Library (see Add Library... above). 
-If not, follow the tipps in [jfreechart-1.0.17-install.pdf](../tree/master/lib/jfreechart-1.0.19/jfreechart-1.0.17-install.pdf), p. 31-35.
+JFreeChart is under Eclipse normally available as User Library (see Add Library... above) and its JAR (v1.0.17) is available in GBG/lib). 
+If not, follow the tipps in [jfreechart-1.0.17-install.pdf](../tree/master/lib/jfreechart-1.0.17/jfreechart-1.0.17-install.pdf), p. 31-35.
 
 If this PDF is not available locally, download it from [https://sourceforge.net/projects/jfreechart/files/2.%20Documentation/1.0.17/jfreechart-1.0.17-install.pdf](https://sourceforge.net/projects/jfreechart/files/2.%20Documentation/1.0.17/jfreechart-1.0.17-install.pdf)
 
