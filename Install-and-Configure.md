@@ -9,15 +9,16 @@ Make a new Eclipse project (New - Java Project) with build path GBG (the downloa
 
 1. Project Properties - Java Compiler - Compiler Compliance Level: 1.8. And have the other two compliance levels in this window also set to 1.8.
 2. Start the GUI: Right mouse on LaunchTrainTTT.java (package games.TicTacToe) - Run - Run As... - Java Application. (Similarly for all the other launchers found in the games package.)
-3. Optional, to locate help files: Edit .classpath and add line
-```
-	<classpathentry excluding="**/*.java" kind="src" path="resources"/>
-```
-4. Optional: Edit Run Configuration: Arguments - VM args = "-ea" (enable assertions, if you want them)
+3. Optional: Edit Run Configuration: Arguments - VM args = "-ea" (enable assertions, if you want them)
 
 
 ## Tips and tricks
 The following tips and tricks are for IDE Eclipse.
+
+If the help files are not found, do the following to locate help files: Edit .classpath and add line
+```
+	<classpathentry excluding="**/*.java" kind="src" path="resources"/>
+```
 
 If the help files in GBG/resources change: Right mouse on project root, F5, Build project. Then the help files will be automatically copied from GBG/resources to GBG/bin, and there the program will find them.
 
@@ -28,7 +29,7 @@ How to cure: Set this option in "Run Dialog - Arguments - VM-Arguments"
 ```
 then the program gets 2048 MB heap space and the error is gone.
 
-If the libraries are not in place (normally they should be found automatically in lib), locate them 'by hand' via 
+If the libraries are not all found by the compiler (normally they should be found automatically in lib/), locate them 'by hand' via 
 1. Project Properties - Java Build Path - Libraries - Add Library... - JCommon & JFreeChart
 2. Project Properties - Java Build Path - Libraries - Add JARs... - SourceGBG/lib/commons-compress-1.9
 
@@ -40,7 +41,7 @@ This is needed for Add JARs... above and for the imports in `agentIO/LoadSaveTD.
 ```
 and similar.
 
-JFreeChart is under Eclipse normally available as User Library (see Add Library... above) and its JAR (v1.0.17) is available in GBG/lib). 
+JFreeChart is under Eclipse normally available as User Library (see Add Library... above) and its JAR (v1.0.17) is also available in SourceGBG/lib). 
 If not, follow the tipps in [jfreechart-1.0.17-install.pdf](../tree/master/lib/jfreechart-1.0.17/jfreechart-1.0.17-install.pdf), p. 31-35.
 
 If this PDF is not available locally, download it from [https://sourceforge.net/projects/jfreechart/files/2.%20Documentation/1.0.17/jfreechart-1.0.17-install.pdf](https://sourceforge.net/projects/jfreechart/files/2.%20Documentation/1.0.17/jfreechart-1.0.17-install.pdf)
