@@ -41,7 +41,7 @@ This is needed for Add JARs... above and for the imports in `agentIO/LoadSaveTD.
 ```
 and similar.
 
-JFreeChart is under Eclipse normally available as User Library (see Add Library... above) and its JAR (v1.0.17) is also available in SourceGBG/lib). 
+JFreeChart is under Eclipse normally available as User Library (see Add Library... above) and its JAR (v1.0.17) is also available in GBG/lib). 
 If not, follow the tipps in [jfreechart-1.0.17-install.pdf](../tree/master/lib/jfreechart-1.0.17/jfreechart-1.0.17-install.pdf), p. 31-35.
 
 If this PDF is not available locally, download it from [https://sourceforge.net/projects/jfreechart/files/2.%20Documentation/1.0.17/jfreechart-1.0.17-install.pdf](https://sourceforge.net/projects/jfreechart/files/2.%20Documentation/1.0.17/jfreechart-1.0.17-install.pdf).
