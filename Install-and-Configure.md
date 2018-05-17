@@ -46,4 +46,6 @@ If not, follow the tipps in [jfreechart-1.0.17-install.pdf](../tree/master/lib/j
 
 If this PDF is not available locally, download it from [https://sourceforge.net/projects/jfreechart/files/2.%20Documentation/1.0.17/jfreechart-1.0.17-install.pdf](https://sourceforge.net/projects/jfreechart/files/2.%20Documentation/1.0.17/jfreechart-1.0.17-install.pdf).
 
+For an in-depth description of classes and interfaces in GBG see the [technical report on GBG [Konen2017]](https://github.com/WolfgangKonen/GBG/blob/master/resources/TR-GBG.pdf). 
+
 
