@@ -7,13 +7,13 @@ Have Java 1.8 or higher installed.
 If Eclipse is your preferred IDE: <br>
 Make a new Eclipse project (New - Java Project) with build path GBG (the downloaded directory, containing src/ and lib/)
 
-1. Project Properties - Java Compiler - Compiler Compliance Level: 1.8. And have the other two compliance levels in this window also set to 1.8
+1. Project Properties - Java Compiler - Compiler Compliance Level: 1.8. And have the other two compliance levels in this window also set to 1.8.
 2. Start the GUI: Right mouse on LaunchTrainTTT.java (package games.TicTacToe) - Run - Run As... - Java Application. (Similarly for all the other launchers found in the games package.)
-4. Optional, to locate help files: Edit .classpath and add line
+3. Optional, to locate help files: Edit .classpath and add line
 ```
 	<classpathentry excluding="**/*.java" kind="src" path="resources"/>
 ```
-5. Optional: Edit Run Configuration: Arguments - VM args = "-ea" (enable assertions, if you want them)
+4. Optional: Edit Run Configuration: Arguments - VM args = "-ea" (enable assertions, if you want them)
 
 
 ## Tips and tricks
