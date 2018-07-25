@@ -4,7 +4,8 @@ Currently implemented board games:
 * [Tic-Tac-Toe](https://en.wikipedia.org/wiki/Tic-tac-toe) (Noughts and Crosses)
 * [Hex](https://en.wikipedia.org/wiki/Hex_(board_game)) (arbitrary board sizes)
 * [2048](https://en.wikipedia.org/wiki/2048_(video_game)) (non-deterministic)
+* [Connect Four](https://en.wikipedia.org/wiki/Connect_Four) (Connect-4, Four-in-a-Row, Captain's Mistress)
 
 Planned board games:
-* [Connect Four](https://en.wikipedia.org/wiki/Connect_Four) (Connect-4, Four-in-a-Row, Captain's Mistress)
 * [Sim](https://en.wikipedia.org/wiki/Sim_(pencil_game)) (Ramsey game, Hexi, 2-player and 3-player variants) 
+* other multi-player games (N>2)
