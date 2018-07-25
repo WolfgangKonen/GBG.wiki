@@ -8,7 +8,7 @@ If Eclipse is your preferred IDE: <br>
 Make a new Eclipse project (New - Java Project) with build path GBG (the downloaded directory, containing src/ and lib/)
 
 1. Project Properties - Java Compiler - Compiler Compliance Level: 1.8. And have the other two compliance levels in this window also set to 1.8.
-2. Start the GUI: Right mouse on [LaunchTrainTTT.java](../tree/master/src/games/TicTacToe/LaunchTrainTTT.java) (package games.TicTacToe) - Run - Run As... - Java Application. (Similarly for all the other launchers found in the games package.)
+2. Start the GUI: Right mouse on [ArenaTrainTTT.java](../tree/master/src/games/TicTacToe/ArenaTrainTTT.java) (package games.TicTacToe) - Run - Run As... - Java Application. (Similarly for all the other ArenaTrain*.java found in the games/<GameName>/ package.)
 3. Optional: Edit Run Configuration: Arguments - VM args = "-ea" (enable assertions, if you want them)
 
 
@@ -30,8 +30,10 @@ How to cure: Set this option in "Run Dialog - Arguments - VM-Arguments"
 then the program gets 2048 MB heap space and the error is gone.
 
 If the libraries are not all found by the compiler (normally they should be found automatically in lib/), locate them 'by hand' via 
-1. Project Properties - Java Build Path - Libraries - Add Library... - JCommon & JFreeChart
-2. Project Properties - Java Build Path - Libraries - Add JARs... - GBG/lib/commons-compress-1.9
+1. Project Properties - Java Build Path - Libraries - Add JARs... - GBG/lib/jfreechart-1.0.17/jcommon-1.0.21.jar
+2. Project Properties - Java Build Path - Libraries - Add JARs... - GBG/lib/jfreechart-1.0.17/jfreechart-1.0.17.jar
+3. Project Properties - Java Build Path - Libraries - Add JARs... - GBG/lib/commons-compress-1.9/commons-compress-1.9.jar
+4. Project Properties - Java Build Path - Libraries - Add JARs... - GBG/lib/commons-math3-3.6.1.jar
 
 If the JAR file commons-compress-1.9.jar is not on your system, locate it from [lib/commons-compress-1.9](lib/commons-compress-1.9) or download it from 
 	 [https://commons.apache.org/proper/commons-compress/download_compress.cgi](https://commons.apache.org/proper/commons-compress/download_compress.cgi).
