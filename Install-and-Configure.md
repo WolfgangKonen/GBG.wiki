@@ -8,7 +8,7 @@ If Eclipse is your preferred IDE: <br>
 Make a new Eclipse project (New - Java Project) with build path GBG (the downloaded directory, containing src/ and lib/)
 
 1. Project Properties - Java Compiler - Compiler Compliance Level: 1.8. And have the other two compliance levels in this window also set to 1.8.
-2. Start the GUI: Right mouse on [ArenaTrainTTT.java](../tree/master/src/games/TicTacToe/ArenaTrainTTT.java) (package games.TicTacToe) - Run - Run As... - Java Application. (Similarly for all the other ArenaTrain*.java found in the games/<GameName>/ package.)
+2. Start the GUI: Right mouse on [ArenaTrainTTT.java](../tree/master/src/games/TicTacToe/ArenaTrainTTT.java) (package games.TicTacToe) - Run - Run As... - Java Application. (Similarly for all the other ArenaTrain*.java found in the games/_GameName_/ packages.)
 3. Optional: Edit Run Configuration: Arguments - VM args = "-ea" (enable assertions, if you want them)
 
 
