@@ -15,11 +15,11 @@ Make a new Eclipse project (New - Java Project) with build path GBG (the downloa
 ## Tips and tricks
 The following tips and tricks are for IDE Eclipse:
 
-If the help files or some image files for the game board (e.g. Connect Four) are not found, do the following to locate them: Edit .classpath and add line
+If help files or image files for the game board (e.g. Connect Four) are not found, do the following to locate them: Edit .classpath and add line
 ```
 	<classpathentry excluding="**/*.java" kind="src" path="resources"/>
 ```
-For other IDEs it might be necessary to have "GBG/resources" in your CLASSPATH environment variable or with the "-classpath" compiler switch. 
+For other IDEs it might be necessary to have "GBG/resources" in your CLASSPATH environment variable or to work with the "-classpath GBG/resources" compiler switch. 
 
 If the help files in GBG/resources change: Right mouse on project root, F5, Build project. Then the help files will be automatically copied from GBG/resources to GBG/bin, and there the program will find them.
 
