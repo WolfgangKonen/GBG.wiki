@@ -15,10 +15,11 @@ Make a new Eclipse project (New - Java Project) with build path GBG (the downloa
 ## Tips and tricks
 The following tips and tricks are for IDE Eclipse:
 
-If the help files are not found, do the following to locate help files: Edit .classpath and add line
+If the help files or some image files for the game board (e.g. Connect Four) are not found, do the following to locate them: Edit .classpath and add line
 ```
 	<classpathentry excluding="**/*.java" kind="src" path="resources"/>
 ```
+For other IDEs it might be necessary to have "GBG/resources" in your CLASSPATH environment variable or with the "-classpath" compiler switch. 
 
 If the help files in GBG/resources change: Right mouse on project root, F5, Build project. Then the help files will be automatically copied from GBG/resources to GBG/bin, and there the program will find them.
 
@@ -43,8 +44,7 @@ This is needed for Add JARs... above and for the imports in `agentIO/LoadSaveTD.
 ```
 and similar.
 
-JFreeChart is under Eclipse normally available as User Library (see Add Library... above) and its JAR (v1.0.17) is also available in GBG/lib). 
-If not, follow the tipps in [jfreechart-1.0.17-install.pdf](../tree/master/lib/jfreechart-1.0.17/jfreechart-1.0.17-install.pdf), p. 31-35.
+JFreeChart is under Eclipse normally available as User Library, but its JAR (v1.0.17) is for convenience also available in GBG/lib). If not, follow the tipps in [jfreechart-1.0.17-install.pdf](../tree/master/lib/jfreechart-1.0.17/jfreechart-1.0.17-install.pdf), p. 31-35.
 
 If this PDF is not available locally, download it from [https://sourceforge.net/projects/jfreechart/files/2.%20Documentation/1.0.17/jfreechart-1.0.17-install.pdf](https://sourceforge.net/projects/jfreechart/files/2.%20Documentation/1.0.17/jfreechart-1.0.17-install.pdf).
 
