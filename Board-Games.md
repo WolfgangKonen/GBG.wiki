@@ -7,5 +7,6 @@ Currently implemented board games:
 * [Connect Four](https://en.wikipedia.org/wiki/Connect_Four) (Connect-4, Four-in-a-Row, Captain's Mistress)
 
 Planned board games:
+* [Rubik's Cube](https://en.wikipedia.org/wiki/Rubik%27s_Cube) (2x2x2 and 3x3x3 variant)
 * [Sim](https://en.wikipedia.org/wiki/Sim_(pencil_game)) (Ramsey game, Hexi, 2-player and 3-player variants) 
 * other multi-player games (N>2)
