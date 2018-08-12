@@ -5,9 +5,9 @@ After checking out the project, you'll have 6 folders:
 * _src_: the Java source code
 * _lib_: the Java libraries needed to run the game
 * _doc_: the Javadoc
-* _agents_: in directories [gameName] (and possible sub-dirs, if the game comes in different flavors, e.g. Hex) there are the stored agents. In sub-dirs _csv_ there are result files from playing games (play*.csv) or from multi training (multiTrain*.csv).
+* _agents_: in directories [gameName] (and possible sub-dirs, if the game comes in different flavors, e.g. Hex) there are the stored agents. In sub-dirs _csv_ there are result files from playing games (_play*.csv_) or from multi training (_multiTrain*.csv_).
 * _logs_: in directories [gameName] (and possible sub-dirs, if the game comes in different flavors, e.g. Hex) there are the stored game logs. [The _logs_ directory is not part of the GitHub distribution. It will be created as soon as the first game log is created.]
-* _resources_: [help files ](https://github.com/WolfgangKonen/GBG/blob/master/resources/HelpGUI-Arena-GBG.htm) (HTM), image files and technical reports (PDF). In sub-dir R_plotTools some R-scripts for visualizing the results from the files in _agents/[gameName]/csv_.
+* _resources_: [help files ](https://github.com/WolfgangKonen/GBG/blob/master/resources/HelpGUI-Arena-GBG.htm) (HTM), image files and technical reports (PDF). In sub-dir _R_plotTools_ there are some R-scripts for visualizing the results from the files in _agents/[gameName]/csv_.
 
 _NOTE_: _agents/2048/sample-TDNT2-forGitHub.agt.zip_ contains a sample TD-n-tuple agent stump (0.8 MB). This file has all parameter settings, but is not trained, because a trained agent would be too large to be stored on GitHub. After loading this agent, set _Train Games_ to 200000 or 300000, train it (approx. 3h) and save it. The saved file _.agt.zip_ will be 93 MB on disk.
 
