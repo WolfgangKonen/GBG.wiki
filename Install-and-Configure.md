@@ -11,24 +11,7 @@ Make a new Eclipse project (New - Java Project) with build path GBG (the downloa
 2. Start the GUI: Right mouse on [ArenaTrainTTT.java](../tree/master/src/games/TicTacToe/ArenaTrainTTT.java) (package games.TicTacToe) - Run - Run As... - Java Application. (Similarly for all the other ArenaTrain*.java found in the games/_GameName_/ packages.)
 3. Optional: Edit Run Configuration: Arguments - VM args = "-ea" (enable assertions, if you want them)
 
-
-## Tips and tricks
-The following tips and tricks are for IDE Eclipse:
-
-If help files or image files for the game board (e.g. Connect Four) are not found, do the following to locate them: Edit .classpath and add line
-```
-	<classpathentry excluding="**/*.java" kind="src" path="resources"/>
-```
-For other IDEs it might be necessary to have "GBG/resources" in your CLASSPATH environment variable or to work with the "-classpath GBG/resources" compiler switch. 
-
-If the help files in GBG/resources change: Right mouse on project root, F5, Build project. Then the help files will be automatically copied from GBG/resources to GBG/bin, and there the program will find them.
-
-When training a big net, there can be a heap-memory crash.
-How to cure: Set this option in "Run Dialog - Arguments - VM-Arguments"
-```
-	-Xmx2048M
-```
-then the program gets 2048 MB heap space and the error is gone.
+## Libraries
 
 If the libraries are not all found by the compiler (normally they should be found automatically in lib/), locate them 'by hand' via 'Project Properties' 
 1. Java Build Path - Libraries - Add JARs... - GBG/lib/jfreechart-1.0.17/jcommon-1.0.21.jar
@@ -48,6 +31,25 @@ and similar.
 JFreeChart is under Eclipse normally available as User Library, but its JAR (v1.0.17) is for convenience also available in GBG/lib). If not, follow the tipps in [jfreechart-1.0.17-install.pdf](../tree/master/lib/jfreechart-1.0.17/jfreechart-1.0.17-install.pdf), p. 31-35.
 
 If this PDF is not available locally, download it from [https://sourceforge.net/projects/jfreechart/files/2.%20Documentation/1.0.17/jfreechart-1.0.17-install.pdf](https://sourceforge.net/projects/jfreechart/files/2.%20Documentation/1.0.17/jfreechart-1.0.17-install.pdf).
+
+
+## Tips and tricks
+The following tips and tricks are for IDE Eclipse:
+
+If help files or image files for the game board (e.g. Connect Four) are not found, do the following to locate them: Edit .classpath and add line
+```
+	<classpathentry excluding="**/*.java" kind="src" path="resources"/>
+```
+For other IDEs it might be necessary to have "GBG/resources" in your CLASSPATH environment variable or to work with the "-classpath GBG/resources" compiler switch. 
+
+If the help files in GBG/resources change: Right mouse on project root, F5, Build project. Then the help files will be automatically copied from GBG/resources to GBG/bin, and there the program will find them.
+
+When training a big net, there can be a heap-memory crash.
+How to cure: Set this option in "Run Dialog - Arguments - VM-Arguments"
+```
+	-Xmx2048M
+```
+then the program gets 2048 MB heap space and the error is gone.
 
 For an in-depth description of classes and interfaces in GBG see the [technical report on GBG [Konen2017]](https://github.com/WolfgangKonen/GBG/blob/master/resources/TR-GBG.pdf). 
 
