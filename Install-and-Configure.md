@@ -18,7 +18,6 @@ If the libraries are not all found by the compiler (normally they should be foun
 2. Java Build Path - Libraries - Add JARs... - GBG/lib/jfreechart-1.0.17/jfreechart-1.0.17.jar
 3. Java Build Path - Libraries - Add JARs... - GBG/lib/commons-compress-1.9/commons-compress-1.9.jar
 4. Java Build Path - Libraries - Add JARs... - GBG/lib/commons-math3-3.6.1.jar
-5. Java Build Path - Libraries - Add JARs... - GBG/lib/jheatchart-0.6/jheatchart-0.6.jar
 
 If the JAR file commons-compress-1.9.jar is not on your system, locate it from [lib/commons-compress-1.9](lib/commons-compress-1.9) or download it from 
 	 [https://commons.apache.org/proper/commons-compress/download_compress.cgi](https://commons.apache.org/proper/commons-compress/download_compress.cgi).
