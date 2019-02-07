@@ -2,6 +2,7 @@ We define a **board game** as such a game being played with a known number of pl
 
 Currently implemented board games:
 * [Tic-Tac-Toe](https://en.wikipedia.org/wiki/Tic-tac-toe) (Noughts and Crosses)
+* [Nim](https://en.wikipedia.org/wiki/Nim) (arbitrary number of heaps)
 * [Hex](https://en.wikipedia.org/wiki/Hex_(board_game)) (arbitrary board sizes)
 * [2048](https://en.wikipedia.org/wiki/2048_(video_game)) (non-deterministic)
 * [Connect Four](https://en.wikipedia.org/wiki/Connect_Four) (Connect-4, Four-in-a-Row, Captain's Mistress)
@@ -9,4 +10,5 @@ Currently implemented board games:
 Planned board games:
 * [Rubik's Cube](https://en.wikipedia.org/wiki/Rubik%27s_Cube) (2x2x2 and 3x3x3 variant)
 * [Sim](https://en.wikipedia.org/wiki/Sim_(pencil_game)) (Ramsey game, Hexi, 2-player and 3-player variants) 
+* [EinStein würfelt nicht](https://de.wikipedia.org/wiki/EinStein_w%C3%BCrfelt_nicht) (2, 3, and 4-player variants)
 * other multi-player games (N>2)
