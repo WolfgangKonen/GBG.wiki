@@ -19,4 +19,4 @@ The source code in _src_ is organized in 6 packages:
 * _agentIO_: classes for loading and saving agents
 * _TournamentSystem_: classes needed to run tournaments
 
-For an in-depth description of classes and interfaces in GBG see the [technical report on GBG [Konen2019]](https://github.com/WolfgangKonen/GBG/blob/master/resources/TR-GBG.pdf). 
+For an in-depth description of classes and interfaces in GBG see the [technical report on GBG [Konen2019]](http://www.gm.fh-koeln.de/ciopwebpub/Kone19a.d/TR-GBG.pdf). 
