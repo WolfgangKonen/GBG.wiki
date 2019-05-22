@@ -46,10 +46,10 @@ If the help files in GBG/resources change: Right mouse on project root, F5, Buil
 When training a big net, there can be a heap-memory crash.
 How to cure: Set this option in "Run Dialog - Arguments - VM-Arguments"
 ```
-	-Xmx2048M
+	-Xmx2048M -ea
 ```
-then the program gets 2048 MB heap space and the error is gone.
+then the program gets 2048 MB heap space and the error is gone. The additional argument -ea enables all assertions in the Java code to make sanity checks during runtime.
 
-For an in-depth description of classes and interfaces in GBG see the [technical report on GBG [Konen2017]](https://github.com/WolfgangKonen/GBG/blob/master/resources/TR-GBG.pdf). 
+For an in-depth description of classes and interfaces in GBG see the [technical report on GBG [Konen2019]](http://www.gm.fh-koeln.de/ciopwebpub/Kone19a.d/TR-GBG.pdf). 
 
 
