@@ -1,4 +1,6 @@
 This page contains a list of published papers/articles that use GBG (if your paper is not listed here, please let me know):
+* [Konen2019b] Konen, Wolfgang: _General Board Game Playing for Education and Research in Generic AI Game Learning_.
+In: Perez, Diego; Mostaghim, Sanaz and Lucas, Simon (eds.), IEEE Conference on Games, London, 2019.
 * [Konen2019] Konen, Wolfgang: _The GBG Class Interface Tutorial V2.0: General Board Game Playing and Learning_, Technical Report, TH Köln - University of Applied Sciences, [http://www.gm.fh-koeln.de/ciopwebpub/Kone19a.d/TR-GBG.pdf](http://www.gm.fh-koeln.de/ciopwebpub/Kone19a.d/TR-GBG.pdf), 2019.
 * [Konen2017] Konen, Wolfgang: _The GBG Class Interface Tutorial: General Board Game Playing and Learning_, Technical Report, TH Köln - University of Applied Sciences, [http://www.gm.fh-koeln.de/ciopwebpub/Kone17a.d/TR-GBG.pdf](http://www.gm.fh-koeln.de/ciopwebpub/Kone17a.d/TR-GBG.pdf), 2017.
 * [Galitzki2017] Galitzki, Kevin: _Selbstlernende Agenten für das skalierbare Spiel Hex: Untersuchung verschiedener KI-Verfahren im GBG-Framework_, Bachelor thesis, TH Köln - University of Applied Sciences, 
