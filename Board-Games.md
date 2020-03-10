@@ -7,7 +7,7 @@ Currently implemented board games:
 * [2048](https://en.wikipedia.org/wiki/2048_(video_game)) (non-deterministic)
 * [Connect Four](https://en.wikipedia.org/wiki/Connect_Four) (Connect-4, Four-in-a-Row, Captain's Mistress)
 * [Othello](https://en.wikipedia.org/wiki/Reversi) (Reversi)
-* [Sim](https://en.wikipedia.org/wiki/Sim_(pencil_game)) (Ramsey game, Hexi, 2-player and 3-player variants) 
+* [Sim](https://en.wikipedia.org/wiki/Sim_(pencil_game)) (arbitrary number of nodes, 2-player and 3-player variants) 
 
 Planned board games:
 * [Rubik's Cube](https://en.wikipedia.org/wiki/Rubik%27s_Cube) (2x2x2 and 3x3x3 variant)
