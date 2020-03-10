@@ -12,7 +12,7 @@ Currently implemented agents
 
 Each agent can be wrapped during {play, eval, compete, inspect} in an n-ply look-ahead tree search (either deterministic: Max-N, or non-deterministic: Expectimax-N) by setting _Wrapper nPly_ in Tab _Other pars_ to a value larger than 0. But _caution_: larger values for _Wrapper nPly_ may quickly lead to very long execution times, depending on the branching factor of your game.
 
-Additionally, there are some game-specific agents, mainly for test and evaluation purposes
-* [Edax](https://github.com/abulmo/edax-reversi), HeurPlayer (for the game Othello)
-* BoutonAgent (for the game Nim)
-* AlphaBetaAgent (for the game Connect-4)
+Additionally, some games have specific agents, mainly for test and evaluation purposes:
+* [Edax](https://github.com/abulmo/edax-reversi), HeurPlayer, BenchPlayer (for game Othello only)
+* BoutonAgent (for game Nim only )
+* AlphaBetaAgent (for game Connect-4 only)
