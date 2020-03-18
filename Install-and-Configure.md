@@ -1,8 +1,8 @@
 ## Starting the framework
 
-To get an easy start into the framework, download `**GBGLaunch.jar**` from the _Code - Release_ section and start it by double-clicking on it. 
+To get an easy start into the framework, download **GBGLaunch.jar** from the _Code - Release_ section and start it by double-clicking on it. 
 
-Start any game and select from the menu `Help - Help File in Browser` in order to view the `GBG Help` with all further informations.
+Start any game and select from the menu `Help - Help File in Browser` in order to view the _GBG Help_ with all further informations.
 
 ## Compiling the framework
 
