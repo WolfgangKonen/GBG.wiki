@@ -1,8 +1,8 @@
 ## Starting the framework
 
-To get an easy start into the framework, download **GBGLaunch.jar** from the _Code - Release_ section and start it by double-clicking on it. 
+To get an easy start into the framework, download `**GBGLaunch.jar**` from the _Code - Release_ section and start it by double-clicking on it. 
 
-Start any game and select from the menu _Help - Help File in Browser_ in order to view the _GBG Help_ with all further informations.
+Start any game and select from the menu `Help - Help File in Browser` in order to view the `GBG Help` with all further informations.
 
 ## Compiling the framework
 
@@ -14,8 +14,8 @@ If Eclipse is your preferred IDE: <br>
 Make a new Eclipse project (New - Java Project) with build path GBG (the downloaded directory, containing src/ and lib/)
 
 1. Project Properties - Java Compiler - Compiler Compliance Level: 1.8. And have the other two compliance levels in this window also set to 1.8.
-2. Start the GUI: Right mouse on [ArenaTrainTTT.java](../tree/master/src/games/TicTacToe/ArenaTrainTTT.java) (package games.TicTacToe) - Run - Run As... - Java Application. (Similarly for all the other ArenaTrain*.java found in the games/_GameName_/ packages.)
-3. Optional: Edit Run Configuration: Arguments - VM args = "-ea" (enable assertions, if you want them)
+2. Start the GUI: Right mouse on [ArenaTrainTTT.java](../tree/master/src/games/TicTacToe/ArenaTrainTTT.java) (package games.TicTacToe) - `Run - Run As... - Java Application`. (Similarly for all the other ArenaTrain*.java found in the games/_GameName_/ packages.)
+3. Optional: Edit Run Configuration: `Arguments - VM args = "-ea"` (enable assertions, if you want them)
 
 ## Libraries
 
@@ -52,9 +52,9 @@ If the help files in GBG/resources change: Right mouse on project root, F5, Buil
 When training a big net, there can be a heap-memory crash.
 How to cure: Set this option in "Run Dialog - Arguments - VM-Arguments"
 ```
-	-Xmx2048M -ea
+	-Xmx4096M -ea
 ```
-then the program gets 2048 MB heap space and the error is gone. The additional argument -ea enables all assertions in the Java code to make sanity checks during runtime.
+then the program gets 4096 MB heap space and the error is gone. The additional argument -ea enables all assertions in the Java code to make sanity checks during runtime.
 
 For an in-depth description of classes and interfaces in GBG see the [technical report on GBG [Konen2019]](http://www.gm.fh-koeln.de/ciopwebpub/Kone19a.d/TR-GBG.pdf). 
 
