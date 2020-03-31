@@ -15,7 +15,7 @@ Make a new Eclipse project (New - Java Project) with build path GBG (the downloa
 
 1. Project Properties - Java Compiler - Compiler Compliance Level: 1.8. And have the other two compliance levels in this window also set to 1.8.
 2. Start the GUI: Right mouse on [ArenaTrainTTT.java](../tree/master/src/games/TicTacToe/ArenaTrainTTT.java) (package games.TicTacToe) - `Run - Run As... - Java Application`. (Similarly for all the other ArenaTrain*.java found in the games/_GameName_/ packages.)
-3. Optional: Edit Run Configurations: `Arguments - VM args = "-ea"` (enable assertions, if you want them)
+3. Optional: Edit `Run - Run Configurations - Arguments - VM args = "-ea"` (enable assertions, if you want them)
 
 ## Libraries
 
@@ -50,7 +50,7 @@ For other IDEs it might be necessary to have "GBG/resources" in your CLASSPATH e
 If the help files in GBG/resources change: Right mouse on project root, F5, Build project. Then the help files will be automatically copied from GBG/resources to GBG/bin, and there the program will find them.
 
 When training a big net, there can be a heap-memory crash.
-How to cure: Set this option in Run Configurations: `Arguments - VM-Arguments`
+How to cure: Set this option in `Rn - Run Configurations - Arguments - VM-Arguments`
 ```
 	-Xmx4096M -ea
 ```
