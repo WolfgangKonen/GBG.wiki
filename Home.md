@@ -24,4 +24,4 @@ the set of interfaces, abstract and non-abstract classes which help to standardi
 those parts of board game playing and learning that otherwise would be tedious and repetitive parts in coding. 
 Alternatively, you can reach the technical report after starting the GBG framework via  `Help - Show TR-GBG.pdf`.
 
-For a detailed description of GBG features and GBG usage, see `Help - Show Help-File` or  `Help - Help-File in Browser` after starting the GBG framework. 
+For a detailed description of GBG features and GBG usage, see `Help - Help File as PDF` or  `Help - Game Rules as PDF` after starting any game of the GBG framework. 
