@@ -9,7 +9,9 @@ After checking out the project, you'll have 6 folders:
 * _logs_: in directories [gameName] (and possible sub-dirs, if the game comes in different flavors, e.g. Hex) there are the stored game logs. [The _logs_ directory is not part of the GitHub distribution. It will be created as soon as the first game log is created.]
 * _resources_: [help files ](https://github.com/WolfgangKonen/GBG/blob/master/resources/HelpGUI-Arena-GBG.htm) (HTM), image files and technical reports (PDF). In sub-dir _R_plotTools_ there are some R-scripts for visualizing the results from the files in _agents/[gameName]/csv_.
 
-_NOTE_: _agents/2048/TDNT3-forGitHub.stub.agt.zip_ contains a sample TD-n-tuple agent stump (0.8 MB). This file is a stub, it has all parameter settings, but is not trained, because a trained agent would be too large to be stored on GitHub. After loading this agent, set _Train Games_ to 200000 or 300000, train it (approx. 3h) and save it. The saved file _.agt.zip_ will be 93 MB on disk. Similarly, _agents/ConnectFour/TCL-EXP-NT3-al37-lam000-6000k-epsfin0.stub.agt_ contains a stub for ConnectFour, which should be trained for 6 million episodes. The saved file will be 6 MB on disk.
+_NOTE_: _agents/2048/TDNT3-forGitHub.stub.agt.zip_ contains a sample TD-n-tuple agent stump (0.8 MB). This file is a stub, it has all parameter settings, but is not trained, because a trained agent would be too large to be stored on GitHub. After loading this agent, set _Train Games_ to 200000 or 300000, train it (approx. 3h) and save it. The saved file _.agt.zip_ will be 93 MB on disk. 
+
+Similarly, _agents/ConnectFour/TCL-EXP-NT3-al37-lam000-6000k-epsfin0.stub.agt_ contains a stub for ConnectFour, which should be trained for 6 million episodes. The saved file will be 6 MB on disk.
 
 The source code in _src_ is organized in 7 packages:
 * _games_: all generic game classes and interfaces. In sub-dirs [gameName] there are the game-specific files and the game GUIs.
