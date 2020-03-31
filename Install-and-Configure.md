@@ -2,7 +2,7 @@
 
 To get an easy start into the framework, download **GBGLaunch.jar** from the `Code - Release` section and start it by double-clicking on it (or start it from a `cmd` window). 
 
-Start any game and select from the menu `Help - Help File in Browser` in order to view the _GBG Help_ with all further informations.
+Start any game and select from the menu `Help - Help File as PDF` in order to view the _GBG Help_ with all further informations. Or select from the menu `Help - Game Rules as PDF` to view the game rules.
 
 ## Compiling the framework
 
