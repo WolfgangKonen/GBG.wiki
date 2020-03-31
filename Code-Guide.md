@@ -13,6 +13,7 @@ _NOTE_: _agents/2048/sample-TDNT2-forGitHub.agt.zip_ contains a sample TD-n-tupl
 
 The source code in _src_ is organized in 6 packages:
 * _games_: all generic game classes and interfaces. In sub-dirs [gameName] there are the game-specific files and the game GUIs.
+* _gui_: classes related to the gam GUI elements
 * _controllers_: the generic AI interface (PlayAgent, AgentBase) and all the built-in AI agents
 * _params_: classes Par* with parameter settings, classes *Params with the corresponding GUIs 
 * _tools_: some auxiliary classes
