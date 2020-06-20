@@ -14,8 +14,9 @@ If Eclipse is your preferred IDE: <br>
 Make a new Eclipse project (New - Java Project) with build path GBG (the downloaded directory, containing src/ and lib/)
 
 1. Project Properties - Java Compiler - Compiler Compliance Level: 1.8. And have the other two compliance levels in this window also set to 1.8.
-2. Start the GUI: Right mouse on [ArenaTrainTTT.java](../tree/master/src/games/TicTacToe/ArenaTrainTTT.java) (package games.TicTacToe) - `Run - Run As... - Java Application`. (Similarly for all the other ArenaTrain*.java found in the games/_GameName_/ packages.)
-3. Optional: Edit `Run - Run Configurations - Arguments - VM args = "-ea"` (enable assertions, if you want them)
+2. Start the GUI: Right mouse on [GBGLaunch.java](../tree/master/src/games/GBGLaunch.java) (package games) - `Run - Run As... - Java Application`. 
+3. Similarly, to start the batch facility: Right mouse on [GBGBatch.java](../tree/master/src/games/GBGBatch.java) (package games) - `Run - Run As... - Java Application`.
+4. Optional: Edit `Run - Run Configurations - Arguments - VM args = "-ea"` (enable assertions, if you want them). For GBGBatch.java you have to specify additional arguments, see the Javadoc on GBGBatch.
 
 ## Libraries
 
