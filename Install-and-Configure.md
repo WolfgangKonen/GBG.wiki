@@ -58,6 +58,6 @@ How to cure: Set this option in `Rn - Run Configurations - Arguments - VM-Argume
 ```
 then the program gets 4096 MB heap space and the error is gone. The additional argument -ea enables all assertions in the Java code to make sanity checks during runtime.
 
-For an in-depth description of classes and interfaces in GBG see the [technical report on GBG [Konen2019]](http://www.gm.fh-koeln.de/ciopwebpub/Kone19a.d/TR-GBG.pdf). 
+For an in-depth description of classes and interfaces in GBG see the [technical report on GBG [Konen2020d]](http://www.gm.fh-koeln.de/ciopwebpub/Konen20d.d/TR-GBG.pdf). 
 
 
