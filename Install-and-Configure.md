@@ -10,7 +10,14 @@ Download GBG from this GitHub repository.
 
 Have Java 1.8 or higher installed.
 
-If Eclipse is your preferred IDE: <br>
+### If IntelliJ IDEA is your preferred IDE
+Make a new IntelliJ project (New - Project) with build path GBG (the downloaded directory, containing src/ and lib/)
+
+1. Libraries: if any .zip files from subdirectories of agents/ are proposed as libraries: de-select them
+2. Click through the New Project dialog until Finish.
+3. Specify Test folder: Project Structure (Strg+Alt+Umschalt+S) – Modules – Tests (green), and mark directory test/
+
+### If Eclipse is your preferred IDE
 Make a new Eclipse project (New - Java Project) with build path GBG (the downloaded directory, containing src/ and lib/)
 
 1. Project Properties - Java Compiler - Compiler Compliance Level: 1.8. And have the other two compliance levels in this window also set to 1.8.
