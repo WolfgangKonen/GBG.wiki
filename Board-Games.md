@@ -11,9 +11,9 @@ Currently implemented board games:
 
 Beta version:
 * [Rubik's Cube](https://en.wikipedia.org/wiki/Rubik%27s_Cube) (2x2x2 and 3x3x3 variant)
-* [Blackjack] (https://en.wikipedia.org/wiki/Blackjack)
-* [Kuhn-Poker] (https://en.wikipedia.org/wiki/Kuhn_poker)
-* [Poker (Texas Hold'em)] (https://de.wikipedia.org/wiki/Texas_Hold%E2%80%99em), (https://en.wikipedia.org/wiki/Texas_hold_%27em)
+* [Blackjack](https://en.wikipedia.org/wiki/Blackjack)
+* [Kuhn-Poker](https://en.wikipedia.org/wiki/Kuhn_poker)
+* [Poker (Texas Hold'em)](https://de.wikipedia.org/wiki/Texas_Hold%E2%80%99em), (https://en.wikipedia.org/wiki/Texas_hold_%27em)
 
 Planned board games:
 * [EinStein würfelt nicht](https://de.wikipedia.org/wiki/EinStein_w%C3%BCrfelt_nicht) (2, 3, and 4-player variants)
