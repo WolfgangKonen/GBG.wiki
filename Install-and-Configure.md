@@ -59,7 +59,7 @@ For other IDEs it might be necessary to have "GBG/resources" in your CLASSPATH e
 If the help files in GBG/resources change: Right mouse on project root, F5, Build project. Then the help files will be automatically copied from GBG/resources to GBG/bin, and there the program will find them.
 
 When training a big net, there can be a heap-memory crash.
-How to cure: Set this option in `Rn - Run Configurations - Arguments - VM-Arguments`
+How to cure: Set this option in `Run - Run Configurations - Arguments - VM-Arguments`
 ```
 	-Xmx4096M -ea
 ```
