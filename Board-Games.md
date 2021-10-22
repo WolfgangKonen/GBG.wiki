@@ -1,6 +1,6 @@
 We define a **board game** as such a game being played with a known number of players, n=1,2,3,..., usually on a game board or on a table. The game proceeds through actions (moves) of each player in turn. This differentiates board games from video games or real-time strategy (RTS) games where usually each player can take an action at any point in time. Note that this definition of board games includes (trick-taking) card games (like Poker, Skat, ...) and 1-player puzzles (like 2048, Rubik's Cube) as well. Games for GBG may be deterministic or non-deterministic.
 
-# Currently implemented board games:
+## Currently implemented board games:
 * [Tic-Tac-Toe](https://en.wikipedia.org/wiki/Tic-tac-toe) (Noughts and Crosses)
 * [Nim](https://en.wikipedia.org/wiki/Nim) (arbitrary number and size of heaps)
 * [Hex](https://en.wikipedia.org/wiki/Hex_(board_game)) (arbitrary board sizes)
@@ -12,10 +12,10 @@ We define a **board game** as such a game being played with a known number of pl
 * [Kuhn Poker](https://en.wikipedia.org/wiki/Kuhn_poker)
 * [Poker (Texas Hold'em)](https://de.wikipedia.org/wiki/Texas_Hold%E2%80%99em), https://en.wikipedia.org/wiki/Texas_hold_%27em
 
-# Beta version:
+## Beta version:
 * [Rubik's Cube](https://en.wikipedia.org/wiki/Rubik%27s_Cube) (2x2x2 and 3x3x3 variant)
 * [EinStein würfelt nicht](https://de.wikipedia.org/wiki/EinStein_w%C3%BCrfelt_nicht) (2, 3, and 4-player variants)
 
-# Planned board games:
+## Planned board games:
 * [Yavalath](http://cambolbro.com/games/yavalath/) (2- and 3-player variant) 
 * other multi-player games (more than 2 players)
