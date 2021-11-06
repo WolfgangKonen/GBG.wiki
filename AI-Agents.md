@@ -19,4 +19,4 @@ Additionally, some games have specific agents, mainly for test and evaluation pu
 * BasicStrategyBlackJackAgent (for game BlackJack only)
 * DAVI2Agent, DAVI3Agent (for game RubiksCube only)
 
-Note that Edax in GBG is only available on Windows-based systems, since it involves a special EXE file.
+Note that Edax in GBG is currently only available on Windows-based systems, since it involves a special EXE file.
