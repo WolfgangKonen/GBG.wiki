@@ -14,11 +14,12 @@ _NOTE_: _agents/2048/TDNT3-forGitHub.stub.agt.zip_ contains a sample TD-n-tuple 
 
 Similarly, _agents/ConnectFour/TCL-EXP-NT3-al37-lam000-6000k-epsfin0.stub.agt_ contains a stub for ConnectFour, which should be trained for 6 million episodes. The saved file will be 6 MB on disk.
 
-The source code in _src_ is organized in 7 packages:
+The source code in _src_ is organized in 9 packages:
 * _agentIO_: classes for loading and saving agents
 * _controllers_: the generic AI interface (PlayAgent, AgentBase) and all the built-in AI agents
 * _games_: all generic game classes and interfaces. In sub-dirs [gameName] there are the game-specific files and the game GUIs.
-* _gui_: classes related to the gam GUI elements
+* _gui_: classes related to the game GUI elements
+* _ludiiInterface_: classes related to an interface between [Ludii](https://ludii.games/) and GBG (beta) 
 * _params_: classes Par* with parameter settings, classes *Params with the corresponding GUIs 
 * _starters_: classes GBGLaunch (start the main GBG-GUI) and GBGBatch (run GBG in batch mode)
 * _tools_: some auxiliary classes
