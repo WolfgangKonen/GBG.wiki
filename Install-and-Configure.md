@@ -8,7 +8,7 @@ Start any game and select from the menu `Help - Help File as PDF` in order to vi
 
 Download GBG from this GitHub repository.
 
-Have Java 1.8 or higher installed.
+Have Java 1.14 or higher installed.
 
 ### If IntelliJ IDEA is your preferred IDE
 Make a new IntelliJ project (New - Project) with build path GBG (the downloaded directory, containing src/ and lib/)
