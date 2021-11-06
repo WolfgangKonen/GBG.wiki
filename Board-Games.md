@@ -14,8 +14,8 @@ We define a **board game** as such a game being played with a known number of pl
 
 ## Beta version
 * [Rubik's Cube](https://en.wikipedia.org/wiki/Rubik%27s_Cube) (2x2x2 and 3x3x3 variant)
-* [EinStein würfelt nicht](https://de.wikipedia.org/wiki/EinStein_w%C3%BCrfelt_nicht) (2, 3, and 4-player variants)
+* [EinStein würfelt nicht](https://de.wikipedia.org/wiki/EinStein_w%C3%BCrfelt_nicht) (EWN, 2, 3, and 4-player variants)
+* [Yavalath](http://cambolbro.com/games/yavalath/) (2- and 3-player variant) 
 
 ## Planned board games
-* [Yavalath](http://cambolbro.com/games/yavalath/) (2- and 3-player variant) 
 * other multi-player games (more than 2 players)
