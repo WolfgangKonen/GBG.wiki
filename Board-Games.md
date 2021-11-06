@@ -10,7 +10,7 @@ We define a **board game** as such a game being played with a known number of pl
 * [Sim](https://en.wikipedia.org/wiki/Sim_(pencil_game)) (arbitrary number of nodes, 2-player and 3-player variants) 
 * [Blackjack](https://en.wikipedia.org/wiki/Blackjack)
 * [Kuhn Poker](https://en.wikipedia.org/wiki/Kuhn_poker)
-* [Poker (Texas Hold'em)](https://de.wikipedia.org/wiki/Texas_Hold%E2%80%99em), https://en.wikipedia.org/wiki/Texas_hold_%27em
+* [Poker](https://de.wikipedia.org/wiki/Texas_Hold%E2%80%99em) (Texas Hold'em)
 
 ## Beta version
 * [Rubik's Cube](https://en.wikipedia.org/wiki/Rubik%27s_Cube) (2x2x2 and 3x3x3 variant)
