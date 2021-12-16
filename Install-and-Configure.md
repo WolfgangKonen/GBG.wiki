@@ -34,6 +34,10 @@ If the libraries are not all found by the compiler (normally they should be foun
 2. Java Build Path - Libraries - Add JARs... - GBG/lib/jfreechart-1.0.17/jfreechart-1.0.17.jar
 3. Java Build Path - Libraries - Add JARs... - GBG/lib/commons-compress-1.9/commons-compress-1.9.jar
 4. Java Build Path - Libraries - Add JARs... - GBG/lib/commons-math3-3.6.1.jar
+5. Java Build Path - Libraries - Add JARs... - GBG/lib/guava-31.0.1-jre.jar
+6. Java Build Path - Libraries - Add JARs... - GBG/lib/junit-runners-1.3.jar
+7. Java Build Path - Libraries - Add JARs... - GBG/lib/Ludii-1.3.0.jar
+
 
 If the JAR file commons-compress-1.9.jar is not on your system, locate it from [lib/commons-compress-1.9](lib/commons-compress-1.9) or download it from 
 	 [https://commons.apache.org/proper/commons-compress/download_compress.cgi](https://commons.apache.org/proper/commons-compress/download_compress.cgi).
@@ -62,9 +66,9 @@ If the help files in GBG/resources change: Right mouse on project root, F5, Buil
 When training a big net, there can be a heap-memory crash.
 How to cure: Set this option in `Run - Run Configurations - Arguments - VM-Arguments`
 ```
-	-Xmx4096M -ea
+	-Xmx12096M -ea
 ```
-then the program gets 4096 MB heap space and the error is gone. The additional argument -ea enables all assertions in the Java code to make sanity checks during runtime.
+then the program gets 12096 MB heap space and the error is gone. The additional argument -ea enables all assertions in the Java code to make sanity checks during runtime.
 
 For an in-depth description of classes and interfaces in GBG see the [technical report on GBG [Konen2022a]](http://www.gm.fh-koeln.de/ciopwebpub/Konen22a.d/TR-GBG.pdf). 
 
