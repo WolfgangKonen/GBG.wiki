@@ -14,6 +14,7 @@ Currently implemented agents
 Each agent can be wrapped during {play, eval, compete, inspect} in 
 * an n-ply look-ahead tree search (either deterministic: Max-N, or non-deterministic: Expectimax-N) 
 * an MCTS-Wrapper (deterministic) or MCTSE-Wrapper (non-deterministic), inspired by AlphaZero
+
 Activate Max-N-Wrapper by setting _Wrapper nPly_ in Tab _Other pars_ to a value larger than 0. But _caution_: larger values for _Wrapper nPly_ may quickly lead to very long execution times, depending on the branching factor of your game.
 Activate MCTS-Wrapper by setting _Wrapper MCTS_ in Tab _Other pars_ to a value larger than 0.
 
