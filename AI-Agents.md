@@ -1,4 +1,4 @@
-# Agents
+### Agents
 
 Currently implemented agents
 * Max-N agent
@@ -22,7 +22,7 @@ Additionally, some games have specific agents, mainly for test and evaluation pu
 
 Note that Edax in GBG is currently only available on Windows-based systems, since it involves a special EXE file.
 
-# Wrappers
+### Wrappers
 
 Each agent can be wrapped during {play, eval, compete, inspect} in 
 * an n-ply look-ahead tree search (either deterministic: Max-N, or non-deterministic: Expectimax-N) 
