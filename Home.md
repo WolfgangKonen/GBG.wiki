@@ -22,6 +22,8 @@ This wiki provides a quick overview over GBG.
 For an in-depth description of classes and interfaces in GBG see the [technical report on GBG [Konen2022a]](http://www.gm.fh-koeln.de/ciopwebpub/Konen22a.d/TR-GBG.pdf). This technical report describes in tutorial form 
 the set of interfaces, abstract and non-abstract classes which help to standardize and implement
 those parts of board game playing and learning that otherwise would be tedious and repetitive parts in coding. 
-Alternatively, you can reach the technical report after starting the GBG framework via  `Help - Show TR-GBG.pdf`.
+Alternatively, you can reach the technical report via [this GitHub-link](https://github.com/WolfgangKonen/GBG/blob/master/resources/TR-GBG.pdf) or, after starting the GBG framework, via  `Help - Show TR-GBG.pdf`.
 
-For a detailed description of GBG features and GBG usage, see `Help - Help File as PDF` or  `Help - Game Rules as PDF` after starting any game of the GBG framework. 
+For a detailed description of GBG features and GBG usage, see `Help - Help File as PDF` after starting any game of the GBG framework or visit alternatively [this GitHub-link (PDF)](https://github.com/WolfgangKonen/GBG/blob/master/resources/HelpGUI-Arena-GBG.pdf) 
+
+For a detailed description of GBG game rules, see `Help - Game Rules as PDF` after starting any game of the GBG framework or visit alternatively [this GitHub-link (PDF)](https://github.com/WolfgangKonen/GBG/blob/master/resources/GameRules-GBG.pdf). 
