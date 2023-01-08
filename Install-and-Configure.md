@@ -17,15 +17,18 @@ Make a new IntelliJ project (New - Project) with build path GBG (the downloaded 
 2. Click through the `New Project` dialog until `Finish`.
 3. Specify Test folder: `File - Project Structure... – Modules – Tests (green)` and mark directory test/.
 4. Specify Resources folder: `File - Project Structure... – Modules – Resources(gray-yellow)` and mark directory resources/.
+5. Start the GUI: Right mouse on [GBGLaunch.java](../tree/master/src/games/GBGLaunch.java) (package starters) - `Run`. 
+6. Similarly, to start the batch facility: Right mouse on [GBGBatch.java](../tree/master/src/games/GBGBatch.java) (package starters) - `Run`.
+7. Optional: `Modify Run Configurations...` and enter `-ea -Xmx12096M` (enable assertions and extended heap space) in the VM options text field. For GBGBatch.java you have to specify additional arguments, see the Javadoc on GBGBatch.
 
 ### If Eclipse is your preferred IDE
 Make a new Eclipse project (New - Java Project) with build path GBG (the downloaded directory, containing src/ and lib/)
 
 1. Project Properties - Java Compiler - Compiler Compliance Level: 1.8. And have the other two compliance levels in this window also set to 1.8.
 2. Include GBG/src and GBG/test into the Java Build Path. 
-2. Start the GUI: Right mouse on [GBGLaunch.java](../tree/master/src/games/GBGLaunch.java) (package games) - `Run - Run As... - Java Application`. 
-3. Similarly, to start the batch facility: Right mouse on [GBGBatch.java](../tree/master/src/games/GBGBatch.java) (package games) - `Run - Run As... - Java Application`.
-4. Optional: Edit `Run - Run Configurations - Arguments - VM args = "-ea"` (enable assertions, if you want them). For GBGBatch.java you have to specify additional arguments, see the Javadoc on GBGBatch.
+3. Start the GUI: Right mouse on [GBGLaunch.java](../tree/master/src/games/GBGLaunch.java) (package starters) - `Run - Run As... - Java Application`. 
+4. Similarly, to start the batch facility: Right mouse on [GBGBatch.java](../tree/master/src/games/GBGBatch.java) (package starters) - `Run - Run As... - Java Application`.
+5. Optional: Edit `Run - Run Configurations - Arguments - VM args = "-ea"` (enable assertions, if you want them). For GBGBatch.java you have to specify additional arguments, see the Javadoc on GBGBatch.
 
 ## Libraries
 
