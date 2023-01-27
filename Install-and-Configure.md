@@ -32,9 +32,9 @@ Make a new Eclipse project (New - Java Project) with build path GBG (the downloa
 
 ## Building a JAR under IntelliJ IDEA
 
-Example: Build and run GBGBatch.jar
+Example: Build and run `GBGBatch.jar`.
 
-* Project Structure (Strg+Alt+Umschalt+S) – Artifact – Add (`+`) – JAR – empty 
+* File - Project Structure (Strg+Alt+Umschalt+S) – Artifacts – Add (`+`) – JAR – empty 
 * specify a name for the new JAR: `GBGBatch.jar`
 * click on GBGBatch.jar and specify a main class
 * specify output directory: `C:\Users\wolfgang\Documents\GitHub\GBG\jartools`
