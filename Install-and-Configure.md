@@ -30,6 +30,25 @@ Make a new Eclipse project (New - Java Project) with build path GBG (the downloa
 4. Similarly, to start the batch facility: Right mouse on [GBGBatch.java](../tree/master/src/games/GBGBatch.java) (package starters) - `Run - Run As... - Java Application`.
 5. Optional: Edit `Run - Run Configurations - Arguments - VM args = "-ea"` (enable assertions, if you want them). For GBGBatch.java you have to specify additional arguments, see the Javadoc on GBGBatch.
 
+## Building a JAR under IntelliJ IDEA
+
+Example: Build and run GBGBatch.jar
+
+* Project Structure (Strg+Alt+Umschalt+S) – Artifact – Add (`+`) – JAR – empty 
+* specify a name for the new JAR: `GBGBatch.jar`
+* click on GBGBatch.jar and specify a main class
+* specify output directory: `C:\Users\wolfgang\Documents\GitHub\GBG\jartools`
+* Output Layout – (`+`) – Module Output – SourceGBG compile output
+* AND add all needed libraries via Output Layout – (`+`) – Extracted Directory
+   - cmaes, commons-compress, commons-math, jcommon, jfreechart
+
+Close the Project Structure window and issue
+
+* Build – Build artifacts … – GBGBatch – Build 
+
+This will create `GBGBatch.jar` in the directory [jartools/](jartools/).
+
+
 ## Libraries
 
 If the libraries are not all found by the compiler (normally they should be found automatically in lib/), locate them 'by hand' via 'Project Properties' 
