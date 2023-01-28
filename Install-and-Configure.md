@@ -17,7 +17,7 @@ Make a new IntelliJ project (New - Project) with build path GBG (the downloaded 
 2. Click through the `New Project` dialog until `Finish`.
 3. Specify Test folder: `File - Project Structure... – Modules – Tests (green)` and mark directory test/.
 4. Specify Resources folder: `File - Project Structure... – Modules – Resources(gray-yellow)` and mark directory resources/.
-5. Start the GUI: Right mouse on [GBGLaunch.java](https://github.com/WolfgangKonen/GBG/blob/master/src/starters/GBGLaunch.java) (package starters) - `Run`. 
+5. Start the GUI: Right mouse on [GBGLaunch.java](../blob/master/src/starters/GBGLaunch.java) (package starters) - `Run`. 
 6. Similarly, to start the batch facility: Right mouse on [GBGBatch.java](https://github.com/WolfgangKonen/GBG/blob/master/src/starters/GBGBatch.java) (package starters) - `Run`.
 7. Optional: `Modify Run Configurations...` and enter `-ea -Xmx12096M` (enable assertions and extended heap space) in the VM options text field. For GBGBatch.java you have to specify additional arguments, see the Javadoc on GBGBatch.
 
