@@ -46,7 +46,7 @@ Close the Project Structure window and issue
 
 * Build – Build artifacts … – GBGBatch – Build 
 
-This will create `GBGBatch.jar` in the directory [jartools/](jartools/).
+This will create `GBGBatch.jar` in the directory [jartools/](../tree/master/jartools/).
 
 
 ## Libraries
